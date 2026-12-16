@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-16T09:12:18.294Z",
+  "syncedAt": "2026-12-16T10:04:07.010Z",
   "count": 1092,
   "expiredDropped": 0,
   "source": "bizinfo-api",
@@ -8,7 +8,7 @@
     "manual": 2,
     "smes24": "failed",
     "duplicatesDropped": 0,
-    "smes24Error": "HTTP 504: {\"timestamp\":\"2026-12-16 18:12:09.616\",\"requestId\":\"b7cc5ac3-6984387\",\"path\":\"/api/pblanc/list\",\"status\":504,\"error\":\"io.netty.channel.ConnectTimeoutException\",\"errorCode\":\"SYSTME504000\",\"message\":\"connection timed out after 50000 ms: /192.168.34.84:28084\"}"
+    "smes24Error": "HTTP 504: {\"timestamp\":\"2026-12-16 19:03:58.843\",\"requestId\":\"5ccc7b9b-6987819\",\"path\":\"/api/pblanc/list\",\"status\":504,\"error\":\"io.netty.channel.ConnectTimeoutException\",\"errorCode\":\"SYSTME504000\",\"message\":\"connection timed out after 50000 ms: /192.168.34.84:28084\"}"
   },
   "supabaseSynced": true
 }
