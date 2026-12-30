@@ -1,14 +1,14 @@
 {
-  "syncedAt": "2026-12-29T04:32:24.868Z",
-  "count": 1211,
-  "expiredDropped": 2624,
+  "syncedAt": "2026-12-30T01:15:24.909Z",
+  "count": 1253,
+  "expiredDropped": 2979,
   "source": "bizinfo-api",
   "sources": {
-    "bizinfo": 1036,
+    "bizinfo": 1054,
     "manual": 2,
-    "smes24": 2797,
-    "duplicatesDropped": 589,
-    "smes24Received": 3386,
+    "smes24": 3176,
+    "duplicatesDropped": 643,
+    "smes24Received": 3819,
     "smes24Fields": [
       "pblancSeq",
       "creatDt",
