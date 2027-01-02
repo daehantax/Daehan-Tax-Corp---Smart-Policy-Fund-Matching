@@ -1,7 +1,7 @@
 {
-  "syncedAt": "2027-01-02T01:07:49.127Z",
-  "count": 642,
-  "expiredDropped": 3155,
+  "syncedAt": "2027-01-02T03:00:04.619Z",
+  "count": 638,
+  "expiredDropped": 3159,
   "source": "bizinfo-api",
   "sources": {
     "bizinfo": 237,
